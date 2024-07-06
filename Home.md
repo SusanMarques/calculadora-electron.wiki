@@ -35,6 +35,66 @@ Esta calculadora possui diversas funcionalidades básicas e avançadas que permi
 ### 6. Histórico
 - **Histórico de Expressões**: Exibe a expressão atual e o resultado após a avaliação, permitindo ao usuário ver o cálculo realizado.
 
+## Estrutura do Projeto
+
+```plaintext
+calculadora-electron/
+├── assets/
+│   └── style.css
+├── js/
+│   └── script.js
+├── index.html
+├── main.js
+├── package.json
+└── README.md
+```
+## Contribuições
+
+Contribuições são bem-vindas! Se você deseja contribuir com este projeto, siga os passos abaixo:
+
+1. Faça um fork do projeto.
+2. Crie uma nova branch para suas modificações:
+    ```sh
+    git checkout -b minha-nova-funcionalidade
+    ```
+3. Commit suas alterações:
+    ```sh
+    git commit -m 'Adiciona nova funcionalidade'
+    ```
+4. Envie para o branch original:
+    ```sh
+    git push origin minha-nova-funcionalidade
+    ```
+5. Abra um Pull Request.
+
+## Licença
+
+Este projeto está licenciado sob a Licença MIT. Consulte o arquivo [LICENSE](https://github.com/SusanMarques/calculadora-electron/blob/master/LICENSE) para obter mais informações.
+
+## Autores e Agradecimentos
+
+- **Susan Marques:** Desenvolvedora principal do projeto.
+
+Agradecimentos especiais a todos os contribuidores e à comunidade que ajudaram com feedbacks e sugestões.
+
+## FAQ
+
+- **Pergunta:** Como posso adicionar mais funcionalidades à calculadora?
+  - **Resposta:** Você pode adicionar mais funcionalidades modificando o arquivo `script.js` para incluir novas operações ou funcionalidades. Também pode editar o arquivo `index.html` para adicionar novos botões ou elementos da interface.
+
+## Roadmap
+
+Planejamento de futuras funcionalidades e melhorias:
+
+- Adicionar suporte para operações matemáticas avançadas.
+- Melhorar a interface do usuário.
+- Adicionar testes automatizados.
+
+## Changelog
+
+- **v1.0.0**
+  - Lançamento inicial da Calculadora com funcionalidades básicas de operações matemáticas e manipulação de expressões.
+
 ## Manual
 
 ### Instruções de Instalação e Execução do Projeto de Calculadora em Electron
@@ -109,3 +169,5 @@ Para limpar toda a expressão e o histórico, clique no botão `AC`. Isso redefi
 
 #### 8. Calculando o Resultado
 Para calcular o resultado da expressão atual, clique no botão `=`. A calculadora avalia a expressão e exibe o resultado no campo de exibição. Se a expressão for inválida, a calculadora exibirá "Error".
+
+
